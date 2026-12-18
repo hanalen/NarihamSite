@@ -5,8 +5,8 @@
 - `index.html`: 앱 소개
 - `privacy.html`: 개인정보처리방침
 - `terms.html`: 이용약관
-- 문의: https://github.com/hanalen/nariham-site/issues
+- 문의: https://github.com/hanalen/NarihamSite/issues
 
 GitHub Pages: Settings → Pages → Deploy from a branch → main / (root).
 
-공개 주소: https://hanalen.github.io/nariham-site/
+공개 주소: https://hanalen.github.io/NarihamSite/
